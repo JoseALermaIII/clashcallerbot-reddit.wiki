@@ -1,9 +1,20 @@
 Welcome to the clashcallerbot-reddit wiki!
-# Getting Started
-This thing has to run 24/7. As a proof of concept, I set it up in an Ubuntu VM. If you are using a different OS, your mileage may vary. Later, it will be ported to a cloud service. Know of an affordable one?
+# Introduction
+If not obvious enough, it's a fork of [SIlver--'s RemindMeBot](https://github.com/SIlver--/remindmebot-reddit)
+It's a sweet (as in awesome) little program.
 
+I plan to make a few tweaks to make it more useful for [/r/ClashofClans](http://reddit.com/r/ClashOfClans) and all other
+related subs.
+
+# Usage information
+At the moment, usage information can be found on the
+[/r/ClashCallerBot info post](https://www.reddit.com/r/ClashCallerBot/comments/2zfkga/clashcallerbot_info/).
+# Getting Started
+This thing has to run 24/7. As a proof of concept, I set it up in an Ubuntu VM. If you are using a different OS, your
+mileage may vary. Later, it will be ported to a cloud service. Know of an affordable one?
 ## Ubuntu 14.04 Setup:
-So, this thing has to run on a machine 24/7. As a proof of concept, I am running it on an Ubuntu VM.
+This is a combination of setting up the Ubuntu OS to run the bot (build packages and setting up MySQL tables) as well as
+adding all the needed dependencies into python. Everything here is run in terminal.
 * Enable compiling from source.(`sudo apt-get install build-essential checkinstall cdbs devscripts dh-make fakeroot
 libxml-parser-perl check avahi-daemon python-dev libffi-dev libssl-dev`)
 There will be a lot of compiling from source in the future...
@@ -29,3 +40,6 @@ There will be a lot of compiling from source in the future...
 * MySQLdb (`sudo -H pip install MySQL-python`)
 * pytz (`sudo -H pip install pytz`)
 * parsedatetime (`sudo -H pip install parsedatetime`)
+# Disclaimer
+Though covered by the MIT License, I reiterate: executing code from the Internet in terminal can end up doing bad things.
+> Read and understand all code you copy and paste before running it.
