@@ -43,6 +43,8 @@ There will be a lot of compiling from source in the future...
 * MySQLdb (`sudo -H pip install MySQL-python`)
 * pytz (`sudo -H pip install pytz`)
 * parsedatetime (`sudo -H pip install parsedatetime`)
+* logging.config
+    * [setup conf file](https://docs.python.org/2/library/logging.config.html#logging-config-fileformat)
 
 # Disclaimer
 Though covered by the MIT License, I reiterate: executing code from the Internet in terminal can end up doing bad things.
