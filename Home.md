@@ -34,7 +34,7 @@ There will be a lot of compiling from source in the future...
     * Login (`mysql --uroot --ppassword`)
         * Create database (`CREATE DATABASE db_name;`)
         * Create message table (`CREATE TABLE table_name (id MEDIUMINT NOT NULL DEFAULT '1', permalink VARCHAR(100),
-        message VARCHAR(50), new_date DATETIME, userID VARCHAR(20), PRIMARY KEY(id));`)
+        message VARCHAR(100), new_date DATETIME, userID VARCHAR(20), PRIMARY KEY(id));`)
         * Create comment table (`CREATE TABLE table_name2 (id MEDIUMINT NOT NULL, list VARCHAR(35),
         PRIMARY KEY(id));`)
             * initialize comment table (`INSERT INTO table_name2 VALUES (1, "'0'");`)
