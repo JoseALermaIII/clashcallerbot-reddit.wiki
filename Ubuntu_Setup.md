@@ -9,7 +9,7 @@ There will be a lot of compiling from source in the future...
     * ndg-httpsclient (`sudo -H pip install -U ndg-httpsclient`)
 * PRAW (`sudo -H pip install praw`)
 * OAuth2Util (`sudo -H pip install praw-oauth2util`)
-    * [Config](github.com/SmBe19/praw-OAuth2Util/OAuth2Util/README.md)
+    * [Config](https://github.com/SmBe19/praw-OAuth2Util/blob/master/OAuth2Util/README.md#config)
 * MySQL (`sudo apt-get install mysql-server`) TODO: Converto to MariaDB (`sudo apt-get install mariadb-server mariadb`)
     * Set MySQL `root` pw (recommended)
     * secure (`mysql_secure_installation`) say yes to everything after first prompt
