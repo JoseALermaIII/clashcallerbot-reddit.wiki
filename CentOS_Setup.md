@@ -8,7 +8,7 @@ tty1.
 `yum install epel-release`
 * Enable compiling from source (`yum install gcc python-devel openssl-devel libffi-devel`) The list of what won't be
 compiled from source is shorter.
-* Install and upgrade pip and wheel (`yum install python-pip && yum install python-wheel && pip install -U pip && pip install -U wheel`)
+* Install and upgrade pip and wheel (`yum install python-pip python-wheel && pip install -U pip wheel`)
     *setuptools (`pip install -U setuptools`)
     *ndg-httpsclient(`pip install -U ndg-httpsclient`)
 * PRAW (`pip install praw`)
@@ -20,7 +20,7 @@ compiled from source is shorter.
     * secure (`mysql_secure_installation`) Say yes to everything.
     * login (`mysql -uroot -ppassword`)
         * Create database (`CREATE DATABASE db_name;`)
-        * Select database (`USE db_name`)
+        * Select database (`USE db_name;`)
         * Create message table (`CREATE TABLE table_name (id INT UNSIGNED NOT NULL AUTO_INCREMENT, permalink VARCHAR(100),
         message VARCHAR(100), new_date DATETIME, userID VARCHAR(20), PRIMARY KEY(id));`)
             * define autoincrement (`ALTER TABLE table_name AUTO_INCREMENT=1;`)
