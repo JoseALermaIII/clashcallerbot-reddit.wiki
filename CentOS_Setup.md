@@ -35,6 +35,10 @@ compiled from source is shorter.
 * parsedatetime (`sudo -H pip install parsedatetime`)
 * logging.config
     * [setup conf file](https://docs.python.org/2/library/logging.config.html#logging-config-fileformat)
+* Initiate process, redirect output, and background process. TODO: daemonize
+
+    `nohup python2.7 clashcallerbot-reply.py > /dev/null 2>&1 &`  
+    `nohup python2.7 clashcallerbot-reply.py > /dev/null 2>&1 &`
 
 # Disclaimer
 Though covered by the MIT License, I reiterate: executing code from the Internet in terminal can end up doing bad things.
