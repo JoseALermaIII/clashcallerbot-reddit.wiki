@@ -13,6 +13,7 @@ compiled from source is shorter.
     * ndg-httpsclient (`pip install -U ndg-httpsclient`)
 * PRAW (`pip install praw`)
 * OAuth2Util (`pip install praw-oauth2util`)
+    * [Config](https://github.com/SmBe19/praw-OAuth2Util/blob/master/OAuth2Util/README.md#config)
 * MySQL/MariaDB (`yum install mariadb-server mariadb mariadb-devel`)
     * start MariaDB (`systemctl start mariadb`)
     * start at boot (`systemctl enable mariadb`)
