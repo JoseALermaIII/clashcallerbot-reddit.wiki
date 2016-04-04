@@ -4,18 +4,19 @@ adding all the needed dependencies into python. Everything here is run in termin
 * Enable compiling from source.(`sudo apt-get install build-essential checkinstall cdbs devscripts dh-make fakeroot
 libxml-parser-perl check avahi-daemon python-dev libffi-dev libssl-dev`)
 There will be a lot of compiling from source in the future...
-* pip (`sudo apt-get install python-pip && sudo -H pip install --upgrade pip`)
-    * setuptools (`sudo -H pip install --upgrade setuptools`)
-    * ndg-httpsclient (`sudo -H pip install --upgrade ndg-httpsclient`)
+* pip (`sudo apt-get install python-pip && sudo -H pip install -U pip`)
+    * setuptools (`sudo -H pip install -U setuptools`)
+    * ndg-httpsclient (`sudo -H pip install -U ndg-httpsclient`)
 * PRAW (`sudo -H pip install praw`)
 * OAuth2Util (`sudo -H pip install praw-oauth2util`)
     * [Config](github.com/SmBe19/praw-OAuth2Util/OAuth2Util/README.md)
-* MySQL (`sudo apt-get install mysql-server`)
-    * Set MySQL `root` pw (optional)
-    * MySQL Client libs (`sudo apt-get install libmysqlclient-dev`)
-        * TODO: Convert to MariaDB (`sudo apt-get install libmariadbclient-dev`)
+* MySQL (`sudo apt-get install mysql-server`) TODO: Converto to MariaDB (`sudo apt-get install mariadb-server mariadb`)
+    * Set MySQL `root` pw (recommended)
+    * secure (`mysql_secure_installation`) say yes to everything after first prompt
+    * MySQL Client libs (`sudo apt-get install libmysqlclient-dev`) TODO: Convert to MariaDB (`sudo apt-get install libmariadbclient-dev`)
     * Login (`mysql --uroot --ppassword`)
         * Create database (`CREATE DATABASE db_name;`)
+        * Select database (`USE db_name;`)
         * Create message table (`CREATE TABLE table_name (id INT UNSIGNED NOT NULL AUTO_INCREMENT, permalink VARCHAR(100),
         message VARCHAR(100), new_date DATETIME, userID VARCHAR(20), PRIMARY KEY(id));`)
             * define autoincrement (`ALTER TABLE table_name AUTO_INCREMENT=1;`)

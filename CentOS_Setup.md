@@ -10,7 +10,7 @@ tty1.
 compiled from source is shorter.
 * Install and upgrade pip and wheel (`yum install python-pip python-wheel && pip install -U pip wheel`)
     * setuptools (`pip install -U setuptools`)
-    * ndg-httpsclient(`pip install -U ndg-httpsclient`)
+    * ndg-httpsclient (`pip install -U ndg-httpsclient`)
 * PRAW (`pip install praw`)
 * OAuth2Util (`pip install praw-oauth2util`)
 * MySQL/MariaDB (`yum install mariadb-server mariadb mariadb-devel`)
