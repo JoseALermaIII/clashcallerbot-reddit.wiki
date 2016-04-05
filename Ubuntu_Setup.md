@@ -1,8 +1,7 @@
 # Ubuntu 14.04 Setup:
 This is a combination of setting up the Ubuntu OS to run the bot (build packages and setting up MySQL tables) as well as
 adding all the needed dependencies into python. Everything here is run in terminal.
-* Enable compiling from source.(`sudo apt-get install build-essential checkinstall cdbs devscripts dh-make fakeroot
-libxml-parser-perl check avahi-daemon python-dev libffi-dev libssl-dev`)
+* Enable compiling from source.(`sudo apt-get install build-essential python-dev libffi-dev libssl-dev`)
 There will be a lot of compiling from source in the future...
 * pip (`sudo apt-get install python-pip && sudo -H pip install -U pip`)
     * setuptools (`sudo -H pip install -U setuptools`)
@@ -10,7 +9,7 @@ There will be a lot of compiling from source in the future...
 * PRAW (`sudo -H pip install praw`)
 * OAuth2Util (`sudo -H pip install praw-oauth2util`)
     * [Config](https://github.com/SmBe19/praw-OAuth2Util/blob/master/OAuth2Util/README.md#config)
-* MySQL (`sudo apt-get install mysql-server`) TODO: Converto to MariaDB (`sudo apt-get install mariadb-server mariadb`)
+* MySQL (`sudo apt-get install mysql-server`) TODO: Convert to MariaDB (`sudo apt-get install mariadb-server mariadb`)
     * Set MySQL `root` pw (recommended)
     * secure (`mysql_secure_installation`) say yes to everything after first prompt
     * MySQL Client libs (`sudo apt-get install libmysqlclient-dev`) TODO: Convert to MariaDB (`sudo apt-get install libmariadbclient-dev`)
