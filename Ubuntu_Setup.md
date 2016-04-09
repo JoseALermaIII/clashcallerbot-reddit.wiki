@@ -1,5 +1,5 @@
 # Ubuntu 14.04 Setup:
-This is a combination of setting up the Ubuntu OS to run the bot (build packages and setting up MySQL tables) as well as
+I went with [Ubuntu Desktop](http://www.ubuntu.com/download) because it is easier to develop in a GUI, but you can easily use one of the other versions (like Server). The following instructions are a combination of setting up the Ubuntu OS to run the bot (build packages and setting up MySQL tables) as well as
 adding all the needed dependencies into python. Everything here is run in terminal.
 * Enable compiling from source.(`sudo apt-get install build-essential python-dev libffi-dev libssl-dev`)
 There will be a lot of compiling from source in the future...
