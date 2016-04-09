@@ -1,5 +1,5 @@
 # CentOS 7.0 Setup:
-How you want CentOS installed is your choice. I went with the minimal.iso so that it would be as lean as possible (since
+How you want CentOS installed is your choice. I went with the [xxx-Minimal.iso](https://wiki.centos.org/Download) so that it would be as lean as possible (since
 I planned for it to be in the cloud) and would only be as large as necessary to run the bot. Installation settings are also up to you
 (security, networking, user accounts, etc.). Since it is a minimal install, there is no GUI and everything is run from
 tty1.
