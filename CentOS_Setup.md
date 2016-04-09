@@ -30,15 +30,15 @@ compiled from source is shorter.
             * initialize comment table (`INSERT INTO table_name2 VALUES (1, "'0'");`)
         * Create Bot user (`GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES,
         LOCK TABLES ON db_name.* TO 'botname'@localhost IDENITFIED BY 'password';`) TODO: Use hashes
-* MySQLdb (`sudo -H pip install MySQL-python`)
-* pytz (`sudo -H pip install pytz`)
-* parsedatetime (`sudo -H pip install parsedatetime`)
+* MySQLdb (`pip install MySQL-python`)
+* pytz (`pip install pytz`)
+* parsedatetime (`pip install parsedatetime`)
 * logging.config
     * [setup conf file](https://docs.python.org/2/library/logging.config.html#logging-config-fileformat)
-* Initiate process, redirect output, and background process. TODO: daemonize
+* Start, redirect output, and background process. TODO: daemonize
 
     `nohup python2.7 clashcallerbot-reply.py > /dev/null 2>&1 &`  
-    `nohup python2.7 clashcallerbot-reply.py > /dev/null 2>&1 &`
+    `nohup python2.7 clashcallerbot-search.py > /dev/null 2>&1 &`
 
 # Disclaimer
 Though covered by the MIT License, I reiterate: executing code from the Internet in terminal can end up doing bad things.
