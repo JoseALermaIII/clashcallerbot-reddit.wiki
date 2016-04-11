@@ -9,7 +9,7 @@ related subs.
 
 # Usage information
 At the moment, usage information can be found on the
-[/r/ClashCallerBot info post](https://www.reddit.com/r/ClashCallerBot/comments/2zfkga/clashcallerbot_info/).
+[/r/ClashCallerBot info post](https://www.reddit.com/r/ClashCallerBot/comments/4e9vo7/clashcallerbot_info/).
 
 # Getting Started
 This thing has to run 24/7. As a proof of concept, I set it up in an Ubuntu VM for the open beta and a CentOS VM for the
