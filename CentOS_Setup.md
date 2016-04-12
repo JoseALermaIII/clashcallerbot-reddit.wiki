@@ -37,8 +37,8 @@ compiled from source is shorter.
     * [setup conf file](https://docs.python.org/2/library/logging.config.html#logging-config-fileformat)
 * Start, redirect output, and background process.
 
-    `nohup python2.7 clashcallerbot-reply.py > /dev/null 2>&1 &`  
-    `nohup python2.7 clashcallerbot-search.py > /dev/null 2>&1 &`
+    `nohup python2.7 clashcallerbot_reply.py > /dev/null 2>&1 &`  
+    `nohup python2.7 clashcallerbot_search.py > /dev/null 2>&1 &`
     * Alternatively, use [systemd service.](https://stackoverflow.com/a/30189540)
 
 # Disclaimer
