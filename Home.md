@@ -25,12 +25,12 @@ eventually have enough to buy the parts to build a headless Mini-ITX machine to 
 to keep it alive).
 
 ## Ubuntu
-For the open beta, I went with an OS that is convenient (need something? There is a package for that) as a proof of
+For the open alpha, I went with an OS that is convenient (need something? There is a package for that) as a proof of
 concept and debugging environment.
 
 For setup information, check out the [Ubuntu Setup Guide](Ubuntu_Setup).
 
 ## CentOS
-For the open alpha, I went with an OS that is often available for production environments.
+For the open beta, I went with an OS that is often available for production environments.
 
 For setup information, check out the [CentOS Setup Guide](CentOS_Setup).
