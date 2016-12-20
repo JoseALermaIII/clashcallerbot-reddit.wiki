@@ -12,8 +12,8 @@ At the moment, usage information can be found on the
 [/r/ClashCallerBot info post](https://www.reddit.com/r/ClashCallerBot/comments/4e9vo7/clashcallerbot_info/).
 
 # Getting Started
-This thing has to run 24/7. As a proof of concept, I set it up in an Ubuntu VM for the open beta and a CentOS VM for the
-open alpha. Production version will (eventually) be on hardware running CentOS. If you are using a different OS, your mileage may vary.
+This thing has to run 24/7. As a proof of concept, I set it up in an Ubuntu VM for the open alpha and a CentOS VM for the
+open beta. Production version will (eventually) be on hardware running CentOS. If you are using a different OS, your mileage may vary.
 
 ## Deployment Options
 If you are willing to pay approximately 30USD/month [Google's Compute Engine](https://cloud.google.com/compute/)
