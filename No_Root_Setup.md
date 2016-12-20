@@ -1,9 +1,9 @@
 # No Root Setup:
 What system you are installing to is your choice, but this setup assumes you do not have root access to it and that at least both python and MySQL are installed.
 
-* Install pip (`wget https://bootstrap.pypa.io/get-pip.py && python get-pip.py --user`)
+* Install locally pip (`wget https://bootstrap.pypa.io/get-pip.py && python get-pip.py --user`)
     * ~/.bashrc: add (`PATH=$PATH:~/.local/bin`) and (`PYTHONPATH=$PYTHONPATH:~/.local/lib`)
-        * `source ~./bashrc` to apply changes
+        * (`source ~./bashrc`) to apply changes
     * Update pip and wheel (`pip install --user -U pip wheel`)
     * setuptools (`pip install --user -U setuptools`)
     * ndg-httpsclient (`pip install --user -U ndg-httpsclient`)
