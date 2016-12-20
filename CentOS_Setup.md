@@ -19,7 +19,7 @@ compiled from source is shorter.
     * start at boot (`systemctl enable mariadb`)
     * confirm (`systemctl status mariadb`)
     * secure (`mysql_secure_installation`) Say yes to everything.
-    * login (`mysql -uroot -ppassword`)
+    * login (`mysql -uroot -p"password"`)
         * Create database (`CREATE DATABASE db_name;`)
         * Select database (`USE db_name;`)
         * Create message table (`CREATE TABLE table_name (id INT UNSIGNED NOT NULL AUTO_INCREMENT, permalink VARCHAR(100),
