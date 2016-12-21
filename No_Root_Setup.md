@@ -1,5 +1,5 @@
 # No Root Setup:
-What system you are installing to is your choice, but this setup assumes you do not have root access to it and that at least both python and MySQL are installed.
+What system you are installing to is your choice, but this setup assumes you do not have root access to it and that at least both python and MySQL are installed. Everything is run from terminal (ssh compatible). **Note:** If you have multiple python versions, replace `python` and `pip` with your version, e.g., `python2.7 get-pip.py --user`, `pip2.7 install --user -U pip wheel`.
 
 * Install pip locally (`wget https://bootstrap.pypa.io/get-pip.py && python get-pip.py --user`)
     * ~/.bashrc: add (`PATH=$PATH:~/.local/bin`) and (`PYTHONPATH=$PYTHONPATH:~/.local/lib`)
