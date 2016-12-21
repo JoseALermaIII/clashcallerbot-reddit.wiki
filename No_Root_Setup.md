@@ -3,7 +3,7 @@ What system you are installing to is your choice, but this setup assumes you do 
 **Note:** If you have multiple python versions, replace `python` and `pip` with your version, e.g., `python2.7 get-pip.py --user`, `pip2.7 install --user -U pip wheel`.
 
 * Install pip locally (`wget https://bootstrap.pypa.io/get-pip.py && python get-pip.py --user`)
-    * ~/.bashrc: add (`PATH=$PATH:~/.local/bin`) and (`PYTHONPATH=$PYTHONPATH:~/.local/lib`)
+    * ~/.bashrc: add (`PATH=$PATH:~/.local/bin`) and (`PYTHONPATH=$PYTHONPATH:~/.local/lib/python/site-packages/`)
         * (`source ~./bashrc`) to apply changes
     * Update pip and wheel (`pip install --user -U pip wheel`)
     * setuptools (`pip install --user -U setuptools`)
@@ -30,8 +30,8 @@ What system you are installing to is your choice, but this setup assumes you do 
     * [setup conf file](https://docs.python.org/2/library/logging.config.html#logging-config-fileformat)
 * Start, redirect output, and background process.
 
-    `nohup python2.7 clashcallerbot_reply.py > /dev/null 2>&1 &`  
-    `nohup python2.7 clashcallerbot_search.py > /dev/null 2>&1 &`
+    `nohup python clashcallerbot_reply.py > /dev/null 2>&1 &`  
+    `nohup python clashcallerbot_search.py > /dev/null 2>&1 &`
     * Alternatively, use [systemd service.](https://stackoverflow.com/a/30189540)
 
 # Disclaimer
