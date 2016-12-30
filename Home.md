@@ -1,11 +1,18 @@
 Welcome to the clashcallerbot-reddit wiki!
 
 # Introduction
+ClashCallerBot was made to help [/r/ClashOfClans](https://np.reddit.com/r/ClashOfClans) clans to coordinate attacks during war from within reddit.
+
+For example, someone wants to attack base 1 and 7, but they haven't posted an update in over an hour and those two bases still haven't been attacked. Is it okay to attack those bases? Did your fellow clan member die? Who knows‽
+
+Well, if s/he (or someone on their behalf) had called those bases for a set period of time, you would know for certain.
+
+Think of ClashCaller! as an independent time keeper that runs entirely within reddit.
+
 If not obvious enough, it's a fork of [SIlver--'s RemindMeBot](https://github.com/SIlver--/remindmebot-reddit)
 It's a sweet (as in awesome) little program.
 
-I plan to make a few tweaks to make it more useful for [/r/ClashofClans](http://reddit.com/r/ClashOfClans) and all other
-related subs.
+I plan to make a few more tweaks to make it more useful for [/r/ClashofClans](http://reddit.com/r/ClashOfClans) and all other related subs.
 
 # Usage information
 At the moment, usage information can be found on the
