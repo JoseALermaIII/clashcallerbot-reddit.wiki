@@ -36,6 +36,6 @@ For the open beta, I went with an OS that is often available for production envi
 For setup information, check out the [CentOS Setup Guide](CentOS_Setup).
 
 ## No Root
-For the final deployment, I got a shared host that does not provide root access, but has both Python and MySQL pre-installed.
+For the final deployment, I got a shared host running CloudLinux OS that does not provide root access, but has both Python and MySQL pre-installed.
 
 For setup information, check out the [No Root Setup Guide](No_Root_Setup).
