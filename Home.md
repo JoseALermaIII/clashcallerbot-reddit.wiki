@@ -20,7 +20,7 @@ At the moment, usage information can be found on the
 
 # Getting Started
 This thing has to run 24/7. As a proof of concept, I set it up in an Ubuntu VM for the open alpha and a CentOS VM for the
-open beta. Production version will (eventually) be on hardware running CentOS. If you are using a different OS, your mileage may vary.
+open beta. Production version is running on CloudLinux OS. If you are using a different OS, your mileage may vary.
 
 ## Deployment Options
 If you are willing to pay approximately 30USD/month [Google's Compute Engine](https://cloud.google.com/compute/)
