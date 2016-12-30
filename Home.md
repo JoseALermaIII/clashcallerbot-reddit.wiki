@@ -14,7 +14,7 @@ It's a sweet (as in awesome) little program.
 
 I plan to make a few more tweaks to make it more useful for [/r/ClashofClans](http://reddit.com/r/ClashOfClans) and all other related subs.
 
-# Usage information
+# Usage Information
 At the moment, usage information can be found on the
 [/r/ClashCallerBot info post](https://www.reddit.com/r/ClashCallerBot/comments/4e9vo7/clashcallerbot_info/).
 
