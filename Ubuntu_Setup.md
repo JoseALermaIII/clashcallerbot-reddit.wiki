@@ -4,10 +4,10 @@ adding all the needed dependencies into python. Everything here is run in termin
 * Enable compiling from source.(`sudo apt-get install build-essential python-dev libffi-dev libssl-dev`)
 There will be a lot of compiling from source in the future...
 * pip (`sudo apt-get install python-pip && sudo -H pip install -U pip`)
-    * setuptools (`sudo -H pip install -U setuptools`)
-    * ndg-httpsclient (`sudo -H pip install -U ndg-httpsclient`)
-* PRAW (`sudo -H pip install praw`)
-* OAuth2Util (`sudo -H pip install praw-oauth2util`)
+    * setuptools (`sudo pip install -U setuptools`)
+    * ndg-httpsclient (`sudo pip install -U ndg-httpsclient`)
+* PRAW (`sudo pip install praw`)
+* OAuth2Util (`sudo pip install praw-oauth2util`)
     * [Config](https://github.com/SmBe19/praw-OAuth2Util/blob/master/OAuth2Util/README.md#config)
 * MySQL (`sudo apt-get install mysql-server`) TODO: Convert to MariaDB (`sudo apt-get install mariadb-server mariadb`)
     * Set MySQL `root` pw (recommended)
@@ -24,9 +24,9 @@ There will be a lot of compiling from source in the future...
             * initialize comment table (`INSERT INTO table_name2 VALUES (1, "'0'");`)
         * Create Bot user (`GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES,
         LOCK TABLES ON db_name.* TO 'botname'@localhost IDENITFIED BY 'password';`) TODO: Use hashes
-* MySQLdb (`sudo -H pip install MySQL-python`)
-* pytz (`sudo -H pip install pytz`)
-* parsedatetime (`sudo -H pip install parsedatetime`)
+* MySQLdb (`sudo pip install MySQL-python`)
+* pytz (`sudo pip install pytz`)
+* parsedatetime (`sudo pip install parsedatetime`)
 * logging.config
     * [setup conf file](https://docs.python.org/2/library/logging.config.html#logging-config-fileformat)
 
