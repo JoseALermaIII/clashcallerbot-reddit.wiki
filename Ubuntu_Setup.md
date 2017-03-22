@@ -3,7 +3,7 @@ I went with [Ubuntu Desktop](http://www.ubuntu.com/download) because it is easie
 adding all the needed dependencies into python. Everything here is run in terminal.
 * Enable compiling from source.(`sudo apt-get install build-essential python-dev libffi-dev libssl-dev`)
 There will be a lot of compiling from source in the future...
-* pip (`sudo apt-get install python-pip && sudo -H pip install -U pip`)
+* pip (`sudo apt-get install python-pip && sudo pip install -U pip`)
     * setuptools (`sudo pip install -U setuptools`)
     * ndg-httpsclient (`sudo pip install -U ndg-httpsclient`)
 * PRAW (`sudo pip install praw`)
