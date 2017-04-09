@@ -23,13 +23,7 @@ This thing has to run 24/7. As a proof of concept, I set it up in an Ubuntu VM f
 open beta. Production version is running on CloudLinux OS. If you are using a different OS, your mileage may vary.
 
 ## Deployment Options
-If you are willing to pay approximately 30USD/month [Google's Compute Engine](https://cloud.google.com/compute/)
-is a good place to deploy it.
-
-I opted for a CentOS 7 VM hosted locally in a Windows 10 Environment.
-My logic being that if I save that 30USD per month, I will
-eventually have enough to buy the parts to build a headless Mini-ITX machine to host it locally (and maybe even a UPS
-to keep it alive).
+Believe me, the list of where I have not deployed it is shorter. I mostly went with virtual machines for the development, and tried putting the production version on a shared host. It is currently being migrated to Amazon EC2 in hopes of minimizing costs.
 
 ## Ubuntu
 For the open alpha, I went with an OS that is convenient (need something? There is a package for that) as a proof of
@@ -43,6 +37,11 @@ For the open beta, I went with an OS that is often available for production envi
 For setup information, check out the [CentOS Setup Guide](CentOS_Setup).
 
 ## No Root
-For the final deployment, I got a shared host running CloudLinux OS that does not provide root access, but has both Python and MySQL pre-installed.
+For my first attempt at a production version, I got a shared host running CloudLinux OS that does not provide root access, but has both Python and MySQL pre-installed.
 
 For setup information, check out the [No Root Setup Guide](No_Root_Setup).
+
+## Amazon EC2
+For what I hope is the final production version, I set up an Amazon EC2 instance running Amazon Linux AMI. I particularly like that it has pip and python pre-installed.
+
+For setup information, check out the [Amazon Setup Guide](Amazon_Setup).
