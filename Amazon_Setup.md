@@ -4,7 +4,7 @@
 * First, [get an AWS account set up/prep for using EC2](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html), then [set up the EC2 instance itself](https://aws.amazon.com/ec2/getting-started/). It is a bit of an orchestration, but worth it.
     * Opted for a t2.micro instance since the free tier lasts 12 months, though that may change to a t1.micro. Also used Security Groups to limit access to My IP and did use a key-pair.
         * It is a good idea to [enable billing alerts](http://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/monitor_estimated_charges_with_cloudwatch.html#turning_on_billing_metrics).
-    * Also [configure an Elastic Block Store (EBS)](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-creating-volume.html) to store the database. Went with 22 GB since it is free, but I may change that to around 10 GB later.
+    * Also [configure an Elastic Block Store (EBS)](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-creating-volume.html) to store the database. Went with 22 GB since it is free, but I may change that to around 10 GB later. Also went with magnetic storage because it costs less than SSD storage and the I/O speed is not needed at the moment.
     * The root volume is deleted on termination of the instance, so I turned on termination protection. Alternatively, the root volume can [be changed to persist](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html#Using_RootDeviceStorage).
     * When connecting with Windows, I prefer PuTTY/KiTTY, but [there is a doc for that.](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html)
 * Next, [secure your EC2 instance](https://aws.amazon.com/articles/1233/):
