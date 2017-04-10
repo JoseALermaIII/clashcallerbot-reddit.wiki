@@ -5,9 +5,11 @@
     * Opted for a t2.micro instance since the free tier lasts 12 months, though that may change to a t1.micro. Also used Security Groups to limit access to My IP and did use a key-pair.
         * It is a good idea to [enable billing alerts](http://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/monitor_estimated_charges_with_cloudwatch.html#turning_on_billing_metrics).
     * Also [configure an Elastic Block Store (EBS)](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-creating-volume.html) to store the database. Went with 22 GB since it is free, but I may change that to around 10 GB later.
+    * The root volume is deleted on termination of the instance, so I turned on termination protection. Alternatively, the root volume can [be changed to persist](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html#Using_RootDeviceStorage).
     * When connecting with Windows, I prefer PuTTY/KiTTY, but [there is a doc for that.](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html)
 * Next, [secure your EC2 instance](https://aws.amazon.com/articles/1233/):
     * It is an old guide, so the only thing that needs to be done is adding a new user (with limited access, by default) to run the bot.
+    * At this point, a [root volume snapshot can be made](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html) to save progress, if persistence was not enabled previously.
 * Now, we can install the dependencies (using the default user, not the new one)
     * `sudo pip install --upgrade pip`
     * To be continued
