@@ -10,6 +10,12 @@
 * Next, [secure your EC2 instance](https://aws.amazon.com/articles/1233/):
     * It is an old guide, so the only thing that needs to be done is adding a new user (with limited access, by default) to run the bot.
     * At this point, a [root volume snapshot can be made](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html) to save progress, if persistence was not enabled previously.
-* Now, we can install the dependencies (using the default user, not the new one)
-    * `sudo pip install --upgrade pip`
-    * To be continued
+* Now, we can install some dependencies (using the default user, not the new one)
+    * `sudo yum install gcc`
+    * `pip install --upgrade pip`
+* Next, as the new user, we can [set up the needed environment.](http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/)
+    * Once in the virtual environment
+        * `pip install -U wheel`
+        * `pip install -U setuptools`
+        * `pip install -U ndg-httpsclient`
+        * To be continued
