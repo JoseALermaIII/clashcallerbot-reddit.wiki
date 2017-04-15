@@ -32,3 +32,7 @@ As the new user, [set up the needed environment.](http://python-guide-pt-br.read
 
     sudo yum install xfsprogs mysql-server
     To be continued
+
+# Disclaimer
+Though covered by the MIT License, I reiterate: executing code from the Internet in terminal can end up doing bad things.
+> Read and understand all code you copy and paste before running it.
