@@ -1,5 +1,5 @@
 # Amazon Linux AMI Setup
-[Amazon Linux AMI](https://aws.amazon.com/amazon-linux-ami/) is a Red Hat based linux distro made to run on the Amazon Elastic Compute Cloud (EC2) of Amazon Web Services (AWS). It is a good choice for having an operating system that is fully up to date and supported by the "host." I particularly like that it is already setup with most of what is needed. If preferred, use Ubuntu, OpenSUSE, Red Hat, et al., but your mileage will vary using this guide. Check out the [CentOS Setup Guide](CentOS_Setup) or the [Ubuntu Setup Guide](Ubuntu_Setup) if using those distros.
+[Amazon Linux AMI](https://aws.amazon.com/amazon-linux-ami/) is a fork of RHEL6 made to run on the Amazon Elastic Compute Cloud (EC2) of Amazon Web Services (AWS). It is a good choice for having an operating system that is fully up to date and supported by the "host." I particularly like that it is already setup with most of what is needed. If preferred, use Ubuntu, OpenSUSE, Red Hat, et al., but your mileage will vary using this guide. Check out the [CentOS Setup Guide](CentOS_Setup) or the [Ubuntu Setup Guide](Ubuntu_Setup) if using those distros.
 
 [Get an AWS account set up/prep for using EC2](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html), then [set up the EC2 instance itself](https://aws.amazon.com/ec2/getting-started/). It is a bit of an orchestration, but worth it.
 
@@ -28,10 +28,23 @@ As the new user, [set up the needed environment.](http://python-guide-pt-br.read
     pip install praw==3.6.0       # bot is currently only compatible with praw 3.x.x
     pip install praw-oauth2util
 
-[Set up a MySQL database within an EBS volume](https://aws.amazon.com/articles/1663) as the default user. The guide is for Ubuntu, but setup is very similar. Once volume is created and attached, the default user needs to run the following from within the Amazon Linux instance:
+[Set up a MySQL database within an EBS volume](https://aws.amazon.com/articles/1663) as the default user. The guide is for Ubuntu, but setup is very similar. Once volume is created and attached, the default user needs to run the following from within the Amazon Linux instance to create an XFS filesystem at `/vol`:
 
+    # Create XFS filesystem
     sudo yum install xfsprogs mysql-server
-    To be continued
+    grep -q xfs /proc/filesystems || sudo modprobe xfs
+    sudo mkfs.xfs /dev/sdb # change to wherever volume is mounted
+    
+    # Mount XFS filesystem
+    echo "/dev/sdb /vol xfs noatime 0 0" | sudo tee -a /etc/fstab
+    sudo mkdir -m 000 /vol
+    sudo mount /vol
+
+Make sure that MySQL is stopped with `sudo service mysqld stop`, then move MySQL into the EBS volume.
+
+    sudo mkdir /vol/etc /vol/lib /vol/log
+
+To be continued
 
 # Disclaimer
 Though covered by the MIT License, I reiterate: executing code from the Internet in terminal can end up doing bad things.
