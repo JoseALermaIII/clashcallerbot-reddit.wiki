@@ -77,9 +77,16 @@ Make sure that MySQL is stopped with `sudo service mysqld stop && sudo service m
 Now that the database has been set up, more dependencies need to be installed in the virtual environment with the **new user**.
 
     source clashcallerbot-reddit/bin/activate    # set virtual environment, if needed
-    
+    pip install MySQL-python
+    pip install pytz
+    pip install parsedatetime
 
-To be continued
+Logging and logging.config are used, so here is the [syntax for a logging.conf file](https://docs.python.org/2/library/logging.config.html#logging-config-fileformat).
+
+Once all relevant files have been added, the bot can be started, output redirected to a null terminal, and process put in the background.
+
+    nohup python clashcallerbot_reply.py > /dev/null 2>&1 &
+    nohup python clashcallerbot_search.py > /dev/null 2>&1 &
 
 # Disclaimer
 Though covered by the MIT License, I reiterate: executing code from the Internet in terminal can end up doing bad things.
