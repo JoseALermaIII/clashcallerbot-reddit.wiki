@@ -39,7 +39,7 @@ From within the MySQL prompt, setup the database itself.
     ALTER TABLE message_table AUTO_INCREMENT=1;
     CREATE TABLE comment_table (id MEDIUMINT NOT NULL, list VARCHAR(35), PRIMARY KEY(id));
     INSERT INTO comment_table VALUES (1, "'0'");
-    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON db_name.* TO 'botname'@localhost IDENITFIED BY 'password';
+    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON db_name.* TO 'botname'@localhost IDENTIFIED BY 'password';
 
 Now that MySQL is setup, install more dependencies.
 
