@@ -15,12 +15,12 @@ Notes:
 
 Next, [secure the EC2 instance](https://aws.amazon.com/articles/1233/). It is an old guide, so the only thing that needs to be done is adding a new user (with limited access, by default) to run the bot. At this point, a [root volume snapshot can be made](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html) to save progress, if persistence was not enabled previously.
 
-Install some dependencies using the default user, not the new one.
+Install some dependencies as the **default user**, not the new one.
 
-    sudo yum install gcc
+    sudo yum install gcc python-devel openssl-devel libffi-devel
     pip install --upgrade pip
 
-As the new user, [set up the needed environment.](http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/) From within the virtual environment, run:
+As the **new user**, [set up the needed environment.](http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/) From within the virtual environment, run:
 
     pip install -U wheel
     pip install -U setuptools
@@ -28,10 +28,10 @@ As the new user, [set up the needed environment.](http://python-guide-pt-br.read
     pip install praw==3.6.0       # bot is currently only compatible with praw 3.x.x
     pip install praw-oauth2util
 
-[Set up a MySQL database within an EBS volume](https://aws.amazon.com/articles/1663) as the default user. The guide is for Ubuntu, but setup is very similar. Once volume is created and attached, the default user needs to run the following from within the Amazon Linux instance to create an XFS filesystem at `/vol`:
+[Set up a MySQL database within an EBS volume](https://aws.amazon.com/articles/1663) as the **default user**. The guide is for Ubuntu, but setup is very similar. Once volume is created and attached, the default user needs to run the following from within the Amazon Linux instance to create an XFS filesystem at `/vol`:
 
     # Create XFS filesystem
-    sudo yum install xfsprogs mysql-server
+    sudo yum install xfsprogs mysql-server mysql-devel
     grep -q xfs /proc/filesystems || sudo modprobe xfs
     sudo mkfs.xfs /dev/sdb # change to wherever volume is mounted
     
@@ -72,7 +72,12 @@ Make sure that MySQL is stopped with `sudo service mysqld stop && sudo service m
     echo "/vol/lib/mysql /var/lib/mysql none bind" | sudo tee -a /etc/fstab
     sudo mount /var/lib/mysql
 
-    sudo service mysqld start
+    sudo service mysqld start && sudo service mysqld status
+
+Now that the database has been set up, more dependencies need to be installed in the virtual environment with the **new user**.
+
+    source clashcallerbot-reddit/bin/activate    # set virtual environment, if needed
+    
 
 To be continued
 
