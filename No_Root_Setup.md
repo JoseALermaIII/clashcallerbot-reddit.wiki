@@ -23,12 +23,12 @@ OAuth2Util needs a [configured oauth.ini file](https://github.com/SmBe19/praw-OA
 From within the MySQL prompt, setup the database itself.
 
     CREATE DATABASE db_name;
-    USE db_name
+    USE db_name;
     CREATE TABLE message_table (id INT UNSIGNED NOT NULL AUTO_INCREMENT, permalink VARCHAR(100), message VARCHAR(100), new_date DATETIME, userID VARCHAR(20), PRIMARY KEY(id));
     ALTER TABLE message_table AUTO_INCREMENT=1;
     CREATE TABLE comment_table (id MEDIUMINT NOT NULL, list VARCHAR(35), PRIMARY KEY(id));
     INSERT INTO comment_table VALUES (1, "'0'");
-    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON db_name.* TO 'botname'@localhost IDENITFIED BY 'password';
+    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON db_name.* TO 'botname'@localhost IDENTIFIED BY 'password';
 
 Now that MySQL is setup, install more dependencies.
 
