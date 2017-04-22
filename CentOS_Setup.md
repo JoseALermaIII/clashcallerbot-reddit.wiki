@@ -15,8 +15,8 @@ Enable compiling from source. The list of what won't be compiled from source is 
 Install and upgrade pip and wheel, then add some dependencies.
 
     yum install python-pip python-wheel && pip install -U pip wheel
-    setuptools (`pip install -U setuptools`)
-    ndg-httpsclient (`pip install -U ndg-httpsclient`)
+    pip install -U setuptools
+    pip install -U ndg-httpsclient
     pip install praw
     pip install praw-oauth2util
 
@@ -24,7 +24,7 @@ OAuth2Util needs a [configured oauth.ini file](https://github.com/SmBe19/praw-OA
 
 Now, setup MySQL/MariaDB.
 
-    yum install mariadb-server mariadb mariadb-devel`)
+    yum install mariadb-server mariadb mariadb-devel
     systemctl start mariadb     # start mariadb
     systemctl enable mariadb     # start at boot
     systemctl status mariadb    # confirm installation
