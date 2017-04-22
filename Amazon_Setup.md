@@ -47,7 +47,7 @@ Now that MySQL is installed, it must be configured.
     sudo mysql_secure_installation    # Say 'y' to everything!
     sudo mysql -uroot -p"password"
 
-From within the mysql prompt, `mysql>`, the database can be set up.
+From within the MySQL prompt, `mysql>`, the database can be set up.
 
     CREATE DATABASE db_name;
     USE db_name;
