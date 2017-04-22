@@ -47,7 +47,7 @@ Now that MySQL is installed, it must be configured.
     sudo mysql_secure_installation    # Say 'y' to everything!
     sudo mysql -uroot -p"password"
 
-From within the mysql prompt, `mysql >`, the database can be set up.
+From within the mysql prompt, `mysql>`, the database can be set up.
 
     CREATE DATABASE db_name;
     USE db_name;
@@ -56,7 +56,7 @@ From within the mysql prompt, `mysql >`, the database can be set up.
     CREATE TABLE comment_table (id MEDIUMINT NOT NULL, list VARCHAR(35), PRIMARY KEY(id));
     INSERT INTO comment_table VALUES (1, "'0'");
     GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON db_name.* TO 'botname'@localhost IDENTIFIED BY 'password';
-    QUIT;
+    QUIT
 
 Make sure that MySQL is stopped with `sudo service mysqld stop`, then move MySQL into the EBS volume.
 
