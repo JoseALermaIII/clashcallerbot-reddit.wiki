@@ -55,7 +55,7 @@ From within the MySQL prompt, `mysql>`, the database can be set up.
     ALTER TABLE message_table AUTO_INCREMENT=1;
     CREATE TABLE comment_table (id MEDIUMINT NOT NULL, list VARCHAR(35), PRIMARY KEY(id));
     INSERT INTO comment_table VALUES (1, "'0'");
-    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, LOCK TABLES ON db_name.* TO 'botname'@localhost IDENTIFIED BY 'password';
+    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, INDEX, ALTER ON db_name.* TO 'botname'@localhost IDENTIFIED BY 'password';
     QUIT
 
 Make sure that MySQL is stopped with `sudo service mysqld stop && sudo service mysqld status`, then move MySQL into the EBS volume.
