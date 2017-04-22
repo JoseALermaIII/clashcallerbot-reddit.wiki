@@ -40,6 +40,24 @@ As the new user, [set up the needed environment.](http://python-guide-pt-br.read
     sudo mkdir -m 000 /vol
     sudo mount /vol
 
+Now that MySQL is installed, it must be configured.
+
+    sudo service mysqld start
+    sudo service mysqld status    # Confirm it is running
+    sudo mysql_secure_installation    # Say 'y' to everything!
+    sudo mysql -uroot -p"password"
+
+From within the mysql prompt, `mysql >`, the database can be set up.
+
+    CREATE DATABASE db_name;
+    USE db_name;
+    CREATE TABLE message_table (id INT UNSIGNED NOT NULL AUTO_INCREMENT, permalink VARCHAR(100), message VARCHAR(100), new_date DATETIME, userID VARCHAR(20), PRIMARY KEY(id));
+    ALTER TABLE message_table AUTO_INCREMENT=1;
+    CREATE TABLE comment_table (id MEDIUMINT NOT NULL, list VARCHAR(35), PRIMARY KEY(id));
+    INSERT INTO comment_table VALUES (1, "'0'");
+    GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, INDEX, ALTER, CREATE TEMPORARY TABLES, LOCK TABLES ON db_name.* TO 'botname'@localhost IDENTIFIED BY 'password';
+    QUIT;
+
 Make sure that MySQL is stopped with `sudo service mysqld stop`, then move MySQL into the EBS volume.
 
     sudo mkdir /vol/etc /vol/lib /vol/log
