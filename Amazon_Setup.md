@@ -1,17 +1,17 @@
 # Amazon Linux AMI Setup
-[Amazon Linux AMI](https://aws.amazon.com/amazon-linux-ami/) is a fork of RHEL6 made to run on the Amazon Elastic Compute Cloud (EC2) of Amazon Web Services (AWS). It is a good choice for having an operating system that is fully up to date and supported by the "host." I particularly like that it is already setup with most of what is needed. If preferred, use Ubuntu, OpenSUSE, Red Hat, et al., but your mileage will vary using this guide. Check out the [CentOS Setup Guide](CentOS_Setup) or the [Ubuntu Setup Guide](Ubuntu_Setup) if using those distros.
+[Amazon Linux AMI](https://aws.amazon.com/amazon-linux-ami/) is a fork of RHEL6 made to run on the Amazon Elastic Compute Cloud (EC2) of Amazon Web Services (AWS). It is a good choice for having an operating system that is fully up to date and supported by the "host." I particularly like that it is already setup with most of what is needed. If preferred, use Ubuntu, OpenSUSE, Red Hat, et al., but your mileage will vary using this guide. Check out the [CentOS Setup Guide](CentOS_Setup) or the [Ubuntu Setup Guide](Ubuntu_Setup) to use those distros.
 
-[Get an AWS account set up/prep for using EC2](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html), then [set up the EC2 instance itself](https://aws.amazon.com/ec2/getting-started/). It is a bit of an orchestration, but worth it.
+[Get an AWS account set up/prep for using EC2](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html), then [set up the EC2 instance](https://aws.amazon.com/ec2/getting-started/) itself. It is a bit of an orchestration, but worth it.
 
 Notes:
-* Opted for a t2.micro instance since the free tier lasts 12 months, though that may change to a t1.micro. Also used Security Groups to limit access to My IP and did use a key-pair.
+* Opted for a t2.micro instance since the free tier lasts 12 months, though that may change to a t1.micro. Also used Security Groups to limit access to My IP and used a key pair.
 * It is a good idea to [enable billing alerts](http://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/monitor_estimated_charges_with_cloudwatch.html#turning_on_billing_metrics).
 
-[Configure an Elastic Block Store (EBS)](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-creating-volume.html) to store the database. Went with 22 GB since it is free, but I may change that to around 10 GB later. Also went with magnetic storage because it costs less than SSD storage and the I/O speed is not needed at the moment.
+[Configure an Elastic Block Store (EBS)](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-creating-volume.html) to store the database. Went with 22 GB since it is free, but I may change that to around 10 GB later. Also went with magnetic storage because it costs less than SSD storage and the I/O speed is not needed right now.
 
 Notes:
-* The root volume is deleted on termination of the instance, so I turned on termination protection. Alternatively, the root volume can [be changed to persist](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html#Using_RootDeviceStorage).
-* When connecting with Windows, I prefer PuTTY/KiTTY, but [there is a doc for that.](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html)
+* The root volume is deleted on termination of the instance, so I turned on termination protection. Alternatively, the root volume can be [changed to persist](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/RootDeviceStorage.html#Using_RootDeviceStorage).
+* When connecting from Windows operating systems, I prefer [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/)/[KiTTY](http://www.9bis.net/kitty/), but there is a [doc detailing setup](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html).
 
 Next, [secure the EC2 instance](https://aws.amazon.com/articles/1233/). It is an old guide, so the only thing that needs to be done is adding a new user (with limited access, by default) to run the bot. At this point, a [root volume snapshot can be made](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSSnapshots.html) to save progress, if persistence was not enabled previously.
 
@@ -20,7 +20,7 @@ Install some dependencies as the **default user**, not the new one.
     sudo yum install gcc python-devel openssl-devel libffi-devel
     pip install --upgrade pip
 
-As the **new user**, [set up the needed environment.](http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/) From within the virtual environment, run:
+As the **new user**, [set up the needed environment](http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/). From within the virtual environment, run:
 
     pip install -U wheel
     pip install -U setuptools
@@ -28,7 +28,7 @@ As the **new user**, [set up the needed environment.](http://python-guide-pt-br.
     pip install praw==3.6.0       # bot is currently only compatible with praw 3.x.x
     pip install praw-oauth2util
 
-[Set up a MySQL database within an EBS volume](https://aws.amazon.com/articles/1663) as the **default user**. The guide is for Ubuntu, but setup is very similar. Once volume is created and attached, the default user needs to run the following from within the Amazon Linux instance to create an XFS filesystem at `/vol`:
+[Set up a MySQL database within an EBS volume](https://aws.amazon.com/articles/1663) as the **default user**. The guide is for Ubuntu, but setup for Amazon Linux is very similar. Once the EBS volume is created and attached, the **default user** needs to run the following from within the Amazon Linux EC2 instance to create an XFS filesystem at `/vol`:
 
     # Create XFS filesystem
     sudo yum install xfsprogs mysql-server mysql-devel
@@ -74,7 +74,7 @@ Make sure that MySQL is stopped with `sudo service mysqld stop && sudo service m
 
     sudo service mysqld start && sudo service mysqld status
 
-Now that the database has been set up, more dependencies need to be installed in the virtual environment with the **new user**.
+Now that the database has been set up, more dependencies need to be installed in the virtual environment as the **new user**.
 
     source clashcallerbot-reddit/bin/activate    # set virtual environment, if needed
     pip install MySQL-python
