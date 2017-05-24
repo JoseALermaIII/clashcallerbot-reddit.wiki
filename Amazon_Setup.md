@@ -1,5 +1,8 @@
 # Amazon Linux AMI Setup
-[Amazon Linux AMI](https://aws.amazon.com/amazon-linux-ami/) is a fork of RHEL6 made to run on the Amazon Elastic Compute Cloud (EC2) of Amazon Web Services (AWS). It is a good choice for having an operating system that is fully up to date and supported by the "host." I particularly like that it is already setup with most of what is needed. If preferred, use Ubuntu, OpenSUSE, Red Hat, et al., but your mileage will vary using this guide. Check out the [CentOS Setup Guide](CentOS_Setup) or the [Ubuntu Setup Guide](Ubuntu_Setup) to use those distros.
+[Amazon Linux AMI](https://aws.amazon.com/amazon-linux-ami/) is a fork of RHEL6 made to run on the Amazon Elastic Compute Cloud (EC2) of Amazon Web Services (AWS). It is a good choice for having an operating system that is fully up to date and supported by the "host." I particularly like that it is already setup with most of what is needed. If preferred, use Ubuntu, OpenSUSE, Red Hat, et al., but your mileage will vary using this guide.
+
+Tip:
+* Check out the [CentOS Setup Guide](CentOS_Setup) or the [Ubuntu Setup Guide](Ubuntu_Setup) if using those distros.
 
 [Get an AWS account set up/prep for using EC2](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html), then [set up the EC2 instance](https://aws.amazon.com/ec2/getting-started/) itself. It is a bit of an orchestration, but worth it.
 
