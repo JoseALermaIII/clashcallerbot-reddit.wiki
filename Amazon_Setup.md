@@ -91,6 +91,7 @@ Logging and logging.config are used, so here is the [syntax for a logging.conf f
 
 Once all relevant files have been added, the bot can be started, output redirected to a null terminal, and process put in the background.
 
+    source clashcallerbot-reddit/bin/activate    # set virtual environment, if needed
     nohup python clashcallerbot_reply.py > /dev/null 2>&1 &
     nohup python clashcallerbot_search.py > /dev/null 2>&1 &
 
