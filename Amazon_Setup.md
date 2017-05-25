@@ -31,7 +31,7 @@ As the **new user**, [set up the needed environment](http://python-guide-pt-br.r
     pip install -U wheel
     pip install -U setuptools
     pip install -U ndg-httpsclient
-    pip install praw==3.6.0       # bot is currently only compatible with praw 3.x.x
+    pip install praw==3.6.1       # bot is currently only compatible with praw 3.6.x
     pip install praw-oauth2util
 
 [Set up a MySQL database within an EBS volume](https://aws.amazon.com/articles/1663) as the **default user**. The guide is for Ubuntu, but setup for Amazon Linux is very similar. Once the EBS volume is created and attached, the **default user** needs to run the following from within the Amazon Linux EC2 instance to create an XFS filesystem at `/vol`:
