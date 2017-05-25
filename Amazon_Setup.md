@@ -95,6 +95,9 @@ Once all relevant files have been added, the bot can be started, output redirect
     nohup python clashcallerbot_reply.py > /dev/null 2>&1 &
     nohup python clashcallerbot_search.py > /dev/null 2>&1 &
 
+>Tip:
+>* The bot has to login to reddit at least once to refresh the oauth token. Amazon Linux does not have a web browser installed by default, so run `sudo yum install lynx` as the **default user** before running the script.
+
 # Disclaimer
 Though covered by the MIT License, I reiterate: executing code from the Internet in terminal can end up doing bad things.
 > Read and understand all code you copy and paste before running it.
